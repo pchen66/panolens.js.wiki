@@ -1,1 +1,3 @@
-[Migration Guide](https://github.com/pchen66/panolens.js/wiki/MigrationGuide)
+### Introduction
+- [Migration Guide](https://github.com/pchen66/panolens.js/wiki/MigrationGuide)
+- [API Documentation](https://pchen66.github.io/Panolens/docs/index.html)
