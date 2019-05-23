@@ -1,1 +1,1 @@
-Welcome to the panolens.js wiki!
+[Migration Guide](https://github.com/pchen66/panolens.js/wiki/MigrationGuide)
