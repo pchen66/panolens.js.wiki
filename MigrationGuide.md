@@ -1,3 +1,8 @@
+# r10 -> r11
+* Add unit tests and code coverage
+* `VideoPanorama.playVideo()` handles promise success and error state
+* Deprecate `video` element with `src` attribute in favor of `source` element
+
 # r9 -> r10
 * Major refactor to ES modules
 * Deprecate `gulp` in favor of `rollup`
